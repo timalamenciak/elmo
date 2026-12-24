@@ -1,3 +1,6 @@
+# ODK-managed rules, do not modify
+# If you need to add your own ignore rules, you may do so below
+# the "End ODK-managed rules" marker at the end of this file.
 .DS_Store
 semantic.cache
 bin/
@@ -6,8 +9,25 @@ bin/
 *.tmp.obo
 *.tmp.owl
 *.tmp.json
+*-relation-graph.tsv.gz
+.template.db
 
 .github/token.txt
+
+/elmo.owl
+/elmo.obo
+/elmo.json
+/elmo.db
+/elmo-base.*
+/elmo-basic.*
+/elmo-full.*
+/elmo-simple.*
+/elmo-simple-non-classified.*
+/mappings/
+/patterns/
+/reports/
+/subsets/
+/bridges/
 
 src/ontology/mirror
 src/ontology/mirror/*
@@ -16,6 +36,7 @@ src/ontology/reports/*
 src/ontology/elmo.owl
 src/ontology/elmo.obo
 src/ontology/elmo.json
+src/ontology/elmo.db
 src/ontology/elmo-base.*
 src/ontology/elmo-basic.*
 src/ontology/elmo-full.*
@@ -29,6 +50,8 @@ src/ontology/ontologyterms.txt
 src/ontology/simple_seed.txt
 src/ontology/patterns
 src/ontology/merged-elmo-edit.owl
+src/ontology/elmo-edit.properties
+src/ontology/bridges
 
 src/ontology/target/
 src/ontology/tmp/*
@@ -44,3 +67,13 @@ src/patterns/data/**/*.ofn
 src/patterns/data/**/*.txt
 src/patterns/pattern_owl_seed.txt
 src/patterns/all_pattern_terms.txt
+
+# End of ODK-managed rules
+
+
+
+
+
+
+
+

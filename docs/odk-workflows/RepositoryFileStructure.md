@@ -7,22 +7,25 @@ The main kinds of files in the repository:
 3. [Components](#components)
 
 ## Release files
+
 Release file are the file that are considered part of the official ontology release and to be used by the community. A detailed description of the release artefacts can be found [here](https://github.com/INCATools/ontology-development-kit/blob/master/docs/ReleaseArtefacts.md).
 
 ## Imports
-Imports are subsets of external ontologies that contain terms and axioms you would like to re-use in your ontology. These are considered "external", like dependencies in software development, and are not included in your "base" product, which is the [release artefact](https://github.com/INCATools/ontology-development-kit/blob/master/docs/ReleaseArtefacts.md) which contains only those axioms that you personally maintain.
+
+Imports are subsets of external ontologies that contain terms and axioms you would like to reuse in your ontology. These are considered "external", like dependencies in software development, and are not included in your "base" product, which is the [release artefact](https://github.com/INCATools/ontology-development-kit/blob/master/docs/ReleaseArtefacts.md) which contains only those axioms that you personally maintain.
 
 These are the current imports in ELMO
 
 | Import | URL | Type |
 | ------ | --- | ---- |
 | ro | http://purl.obolibrary.org/obo/ro.owl | slme |
-| bfo | http://purl.obolibrary.org/obo/bfo.owl | None |
+| bfo | http://purl.obolibrary.org/obo/bfo.owl | slme |
 | envo | http://purl.obolibrary.org/obo/envo.owl | minimal |
-| cob | http://purl.obolibrary.org/obo/cob.owl | None |
+| pato | http://purl.obolibrary.org/obo/pato.owl | minimal |
+| cob | http://purl.obolibrary.org/obo/cob.owl | slme |
 | orcidio | https://w3id.org/orcidio/orcidio.owl | filter |
-
 ## Components
+
 Components, in contrast to imports, are considered full members of the ontology. This means that any axiom in a component is also included in the ontology base - which means it is considered _native_ to the ontology. While this sounds complicated, consider this: conceptually, no component should be part of more than one ontology. If that seems to be the case, we are most likely talking about an import. Components are often not needed for ontologies, but there are some use cases:
 
 1. There is an automated process that generates and re-generates a part of the ontology
@@ -35,3 +38,5 @@ These are the components in ELMO
 | -------- | --- |
 | interventions.owl | None |
 | ecosystems.owl | None |
+| variables.owl | None |
+| cas.owl | None |
